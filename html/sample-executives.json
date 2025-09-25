@@ -1,0 +1,54 @@
+{
+  "executives": [
+    {
+      "id": "sample-1",
+      "first_name": "Avery",
+      "last_name": "Ramirez",
+      "title": "Chief Executive Officer",
+      "company_name": "Zephyr Technologies",
+      "location": "San Francisco, CA",
+      "profile_url": "https://www.execatlas.com/executives/avery-ramirez",
+      "headshot_url": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=300&q=80",
+      "board_memberships": [
+        {
+          "organization": "Zephyr Technologies",
+          "role": "Director"
+        },
+        {
+          "organization": "GreenWave Energy",
+          "role": "Independent Director"
+        }
+      ],
+      "last_updated": "2023-10-12T15:00:00Z"
+    },
+    {
+      "id": "sample-2",
+      "first_name": "Morgan",
+      "last_name": "Lee",
+      "title": "Chief Financial Officer",
+      "company_name": "Atlas Manufacturing",
+      "location": "Chicago, IL",
+      "profile_url": "https://www.execatlas.com/executives/morgan-lee",
+      "headshot_url": "https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=300&q=80",
+      "board_memberships": [
+        {
+          "organization": "Atlas Manufacturing",
+          "role": "Executive Director"
+        }
+      ],
+      "last_updated": "2024-01-18T09:30:00Z"
+    },
+    {
+      "id": "sample-3",
+      "first_name": "Jordan",
+      "last_name": "Chen",
+      "title": "Chief Operating Officer",
+      "company_name": "Northstar Logistics",
+      "location": "New York, NY",
+      "profile_url": "https://www.execatlas.com/executives/jordan-chen",
+      "headshot_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=300&q=80",
+      "board_memberships": [],
+      "last_updated": "2023-07-05T12:10:00Z"
+    }
+  ]
+}
